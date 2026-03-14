@@ -1,0 +1,21 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Node.js Lab Work - Async, libuv, Event Loop, V8, OS, Modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js start",
+    "build": "node index.js build",
+    "deploy": "node index.js deploy",
+    "dev": "nodemon index.js start",
+    "use": "node use.js"
+  },
+  "keywords": ["nodejs", "lab", "async", "modules"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "nodemon": "^3.0.2"
+  }
+}
